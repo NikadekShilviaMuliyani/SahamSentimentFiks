@@ -1,0 +1,14 @@
+{
+  "selected_model": "Logistic Regression",
+  "naive_bayes_alpha": 0.1,
+  "logistic_regression_C": 3.0,
+  "selected_by": "validation_macro_f1",
+  "random_state": 42,
+  "tfidf_features": 5000,
+  "classes": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "scikit_learn_version": "1.6.1"
+}

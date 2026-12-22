@@ -1,0 +1,9 @@
+{
+  "metode": "Menambahkan satu contoh feedback berlabel Neutral ke data training",
+  "teks_feedback": "Perdagangan saham hari ini berlangsung dengan volume transaksi yang stabil.",
+  "label_feedback": "Neutral",
+  "jumlah_data_training_awal": 2603,
+  "jumlah_data_training_setelah_feedback": 2604,
+  "jumlah_data_testing": 326,
+  "test_set_diubah": false
+}
