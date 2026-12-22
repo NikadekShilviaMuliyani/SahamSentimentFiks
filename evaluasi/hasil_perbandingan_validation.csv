@@ -1,0 +1,3 @@
+Model,Konfigurasi,Accuracy,Macro-F1
+Logistic Regression,C=3.0,0.7661538461538462,0.7311405352680572
+Multinomial Naive Bayes,alpha=0.1,0.7107692307692308,0.66942150456675
