@@ -16,7 +16,7 @@ Model sudah ada di `models/`, tidak perlu diunduh atau dilatih ulang.
 | app.py | Tahap online (Gradio): validasi, inferensi, log, feedback |
 | preprocessing.py | Preprocessing (sama dengan UTS) dan penyamaran data pada log |
 | evaluate.py | Skor, confusion matrix, dan daftar kesalahan |
-| notebooks/ | Kode offline: training (01) dan perbaikan (02), dijalankan di Google Colab |
+| notebooks/UAS_NLP_Offline.ipynb | Kode offline: training, evaluasi, dan perbaikan (Google Colab) |
 | models/v1, models/v2 | Model, vectorizer, pemetaan label, konfigurasi |
 | data/ | Data train, validation, test hasil preprocessing |
 | evaluasi/ | Bukti evaluasi dan analisis kesalahan |
