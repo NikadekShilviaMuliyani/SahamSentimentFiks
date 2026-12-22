@@ -1,0 +1,7 @@
+﻿timestamp,prediksi_model,label_koreksi_pengguna,catatan
+2026-12-22T01:30:17.875203,Positive,Positive,Prediksi sesuai dengan sentimen kalimat yang dimasukkan.
+2026-12-22T01:31:16.648069,Negative,Negative,Prediksi sesuai dengan sentimen kalimat yang dimasukkan.
+2026-12-22T01:33:35.090323,Positive,Positive,Kalimat bersifat informatif dan tidak menunjukkan kecenderungan sentimen positif maupun negatif. Model salah mengklasifikasikan sentimen netral sebagai positif.
+2026-12-22T01:34:55.987173,Negative,Negative,Prediksi sesuai dengan sentimen kalimat yang dimasukkan.
+2026-12-22T01:36:50.268123,Positive,Positive,Prediksi sesuai dengan sentimen kalimat yang dimasukkan.
+2026-12-22T01:49:59.171672,Positive,Neutral,"Kalimat ini bersifat informatif dan hanya menjelaskan kondisi perdagangan saham yang stabil, tanpa menunjukkan kecenderungan sentimen positif maupun negatif. Oleh karena itu, kalimat dikategorikan sebagai sentimen netral."

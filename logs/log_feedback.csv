@@ -1,0 +1,4 @@
+waktu,versi,teks,prediksi,label_koreksi,catatan
+2026-12-22T17:20:08,v2,Harga saham perusahaan meningkat tajam dan investor mulai optimis.,Positive,Positive,
+2026-12-22T17:20:47,v2,Kinerja saham terus melemah dan investor mengalami kerugian besar.,Negative,Negative,
+2026-12-22T17:22:59,v2,"BBCA turun tapi saya tidak khawatir, malah waktunya nyicil.",Negative,Positive,Kalimat ini optimis karena penulis melihat penurunan sebagai kesempatan membeli.
